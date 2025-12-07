@@ -18,3 +18,4 @@
 
 [Rearrangements of cut image mosaics(Version 8-Endless mosaic generation with bioms generation but cut into uneven tiles) | Babylon.js Playground](https://playground.babylonjs.com/#1G5ILK#0)
 
+[Rearrangements of cut image mosaics(Version 9 - Mosaics of images cut by the Voronoi algorithm) | Babylon.js Playground](https://playground.babylonjs.com/#F3RHPU)
